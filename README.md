@@ -4,7 +4,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](#)
 [![Kaggle](https://img.shields.io/badge/Kaggle-Notebook-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/qasimhu/human-immune-multiomics-atlas)
-[![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://YOUR_APP.streamlit.app)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://immune-cell-type-classifier-sajvphyapp3vfcgsgr5hrnp.streamlit.app)
 [![License](https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge)](#license)
 
 *Classifying 8 human immune cell types from single-cell RNA-seq data — because your immune system deserves better than eyeballing gene expression plots.*
